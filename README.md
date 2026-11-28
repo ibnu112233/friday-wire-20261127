@@ -1,11 +1,14 @@
 # The Friday Wire — 27 November 2026
 
-Entry for the make.fun bounty **"Sum up 27 November's world news in one image"**
-(https://make.fun/bounty/news-image-20261127).
+[![make.fun](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
+[![Rank](https://make.fun/badge/news-image-20261127/ibnu112233/friday-wire-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127)
+[![Reward](https://make.fun/badge/news-image-20261127/ibnu112233/friday-wire-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
 
-Status: BUILT AND VERIFIED LOCALLY — not yet submitted. No repo created
-yet, no entry sent. Submission still needs the user's own Chrome with
-Solflare, and the deadline is Sunday 29 November 2026, 07:00 WIB.
+Entry for the make.fun bounty: [Sum up 27 November's world news in one image](https://make.fun/bounty/news-image-20261127).
+
+Status: BUILT AND VERIFIED LOCALLY — README badges added for the
+make.fun submission checks; resubmission pending. Deadline is Sunday
+29 November 2026, 07:00 WIB.
 
 ## The graded entry: `main.ts` + `entry.png`
 
